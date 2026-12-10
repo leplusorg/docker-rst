@@ -3,11 +3,11 @@
 Multi-platform Docker container with utilities to process reStructuredText files (`docutils`, `pandoc`, `rst2pdf`...).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](rst/Dockerfile)
-[![Docker Build](https://github.com/leplusorg/docker-rst/workflows/Docker/badge.svg)](https://github.com/leplusorg/docker-rst/actions?query=workflow:"Docker")
+[![Docker Build](https://github.com/leplusorg/docker-rst/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-rst/actions?query=workflow:"Docker"+branch:main)
 [![Docker Stars](https://img.shields.io/docker/stars/leplusorg/rst)](https://hub.docker.com/r/leplusorg/rst)
 [![Docker Pulls](https://img.shields.io/docker/pulls/leplusorg/rst)](https://hub.docker.com/r/leplusorg/rst)
 [![Docker Version](https://img.shields.io/github/v/release/leplusorg/docker-rst?sort=semver)](https://hub.docker.com/r/leplusorg/rst)
-[![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/10081/badge)](https://bestpractices.coreinfrastructure.org/projects/11221)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/11221/badge)](https://www.bestpractices.dev/projects/11221)
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/leplusorg/docker-rst/badge)](https://securityscorecards.dev/viewer/?uri=github.com/leplusorg/docker-rst)
 
 ## Example without using the filesystem
