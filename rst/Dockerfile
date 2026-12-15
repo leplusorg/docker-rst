@@ -19,7 +19,7 @@ RUN apk upgrade --no-cache \
     pandoc-cli=3.10-r0 \
     pipx=1.14.0-r0 \
     py3-docutils=0.21.2-r2 \
-    py3-pip=26.1.2-r1 \
+    py3-pip=26.2.1-r1 \
     python3=3.14.11-r0 \
     && apk cache --no-cache clean \
     && rm -rf /var/cache/apk/*
