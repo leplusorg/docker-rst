@@ -16,7 +16,7 @@ RUN apk upgrade --no-cache \
     coreutils=9.11-r3 \
     curl=8.23.0-r0 \
     git=2.56.1-r0 \
-    pandoc-cli=3.10-r0 \
+    pandoc-cli=3.14-r0 \
     pipx=1.18.16-r0 \
     py3-docutils=0.21.2-r2 \
     py3-pip=26.2.1-r1 \
