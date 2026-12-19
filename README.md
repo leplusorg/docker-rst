@@ -1,6 +1,8 @@
 # reStructuredText
 
-Multi-platform Docker container with utilities to process reStructuredText files (`docutils`, `pandoc`, `rst2pdf`...).
+Multi-platform Docker image and GitHub Action with utilities to process, check and convert reStructuredText documentation (`docutils`, `pandoc`, `rst2pdf`, `rstcheck`...).
+
+Use it as a [GitHub Action](#use-as-a-github-action) or as a [Docker image](https://hub.docker.com/r/leplusorg/rst).
 
 [![Dockerfile](https://img.shields.io/badge/GitHub-Dockerfile-blue)](rst/Dockerfile)
 [![Docker Build](https://github.com/leplusorg/docker-rst/actions/workflows/docker-build-push.yml/badge.svg?branch=main)](https://github.com/leplusorg/docker-rst/actions?query=workflow:"Docker"+branch:main)
