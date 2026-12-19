@@ -73,7 +73,7 @@ jobs:
           # could read it from the mounted workspace.
           persist-credentials: false
       - name: Convert reStructuredText to HTML
-        uses: leplusorg/docker-rst@v3.25.0
+        uses: leplusorg/docker-rst@f9af12849dbed63fb1fe2bb78ed2710b45cff3a0 # v3.25.0
         with:
           args: docutils input.rst output.html
 ```
@@ -94,7 +94,7 @@ its output, enable it explicitly:
 
 ```yaml
 - name: Convert reStructuredText to HTML
-  uses: leplusorg/docker-rst@v3.25.0
+  uses: leplusorg/docker-rst@f9af12849dbed63fb1fe2bb78ed2710b45cff3a0 # v3.25.0
   with:
     network: default
     args: docutils input.rst output.html
@@ -122,10 +122,11 @@ The action runs the `leplusorg/rst` image matching the release you pin it to:
 reads the version from its own code (the base image version in
 [`rst/Dockerfile`](rst/Dockerfile), which is also what names each release), so
 pinning to the release's full commit SHA works the same way and is the safest
-option, since a SHA cannot be moved like a tag can:
+option, since a SHA cannot be moved like a tag can. That is the form the
+examples above use:
 
 ```yaml
-- uses: leplusorg/docker-rst@<full commit SHA of the release> # v3.25.0
+- uses: leplusorg/docker-rst@f9af12849dbed63fb1fe2bb78ed2710b45cff3a0 # v3.25.0
 ```
 
 Because the image version, the GitHub release and the Git tag are always the
