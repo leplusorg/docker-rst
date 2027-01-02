@@ -14,6 +14,9 @@ Build context for the `leplusorg/rst` container image. See the
   its own virtual environment. Lines marked `# constraint` are not installed as
   tools: they are passed to pip as constraints to pin a dependency of one of the
   tools (the comment above each one explains why).
+- `osv-scanner.toml` — the vulnerabilities in the dependencies of
+  `requirements.txt` that osv-scanner should not report, each with its reason
+  and an expiry date.
 
 ## Manifests
 
